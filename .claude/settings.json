@@ -1,10 +1,12 @@
 {
   "permissions": {
-    "defaultMode": "auto",
-    "allow": ["mcp__claude-artifacts"],
-    "deny": []
+    "allow": [
+      "mcp__claude-artifacts"
+    ],
+    "deny": [],
+    "defaultMode": "auto"
   },
-  "model": "sonnet",
+  "model": "opus",
   "statusLine": {
     "type": "command",
     "command": "~/.claude/tmux-statusline.sh"
@@ -20,6 +22,8 @@
   },
   "tui": "fullscreen",
   "theme": "auto",
+  "idleCompaction": false,
+  "switchModelsOnFlag": true,
   "agentPushNotifEnabled": true,
   "autoMode": {
     "environment": [
@@ -48,7 +52,5 @@
       "**Trusted repo**: /home/fuge/code/photo-framer (no remotes configured)",
       "**Org-specific CLIs**: None configured"
     ]
-  },
-  "idleCompaction": false,
-  "switchModelsOnFlag": true
+  }
 }
